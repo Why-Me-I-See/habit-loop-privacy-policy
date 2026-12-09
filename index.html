@@ -1,231 +1,135 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
+  <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Privacy Policy — Habit Loop</title>
+  <meta name="description" content="Privacy Policy for Habit Loop, an offline habit tracker by Why Me." />
   <style>
     :root {
-      --bg: #f6f4ff;
+      --bg: #f6f4f8;
       --card: #ffffff;
-      --text: #1e1b2e;
-      --muted: #5b5675;
-      --accent: #4f46e5;
-      --border: #e8e4f5;
+      --text: #1a1a2e;
+      --muted: #5c5c72;
+      --accent: #5b4bdb;
+      --line: #e6e2ef;
     }
-
     * { box-sizing: border-box; }
-
     body {
       margin: 0;
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      line-height: 1.65;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: radial-gradient(1200px 600px at 50% -10%, #ece8ff 0%, var(--bg) 55%);
       color: var(--text);
-      background:
-        radial-gradient(ellipse 80% 50% at 50% -20%, #ddd6fe 0%, transparent 55%),
-        var(--bg);
+      line-height: 1.6;
     }
-
     main {
       max-width: 720px;
       margin: 0 auto;
       padding: 48px 20px 80px;
     }
-
-    header {
-      margin-bottom: 36px;
-      padding-bottom: 24px;
-      border-bottom: 1px solid var(--border);
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 36px 28px;
+      box-shadow: 0 12px 40px rgba(26, 26, 46, 0.06);
     }
-
-    .eyebrow {
-      display: inline-block;
-      font-size: 0.8rem;
-      font-weight: 600;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 8px;
-    }
-
     h1 {
       margin: 0 0 8px;
-      font-size: clamp(1.75rem, 4vw, 2.25rem);
-      line-height: 1.2;
+      font-size: 2rem;
+      letter-spacing: -0.03em;
     }
-
     .meta {
-      margin: 0;
       color: var(--muted);
+      margin: 0 0 28px;
       font-size: 0.95rem;
     }
-
-    section {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 24px 28px;
-      margin-bottom: 16px;
-    }
-
     h2 {
-      margin: 0 0 12px;
+      margin: 28px 0 10px;
       font-size: 1.15rem;
       color: var(--accent);
     }
-
     p, li { color: var(--text); }
-
-    p { margin: 0 0 12px; }
-    p:last-child { margin-bottom: 0; }
-
-    ul {
-      margin: 0 0 12px;
-      padding-left: 1.25rem;
-    }
-
-    li { margin-bottom: 6px; }
-
+    ul { padding-left: 1.2rem; }
     a { color: var(--accent); }
-
     footer {
-      margin-top: 28px;
+      margin-top: 32px;
       color: var(--muted);
       font-size: 0.9rem;
-      text-align: center;
     }
   </style>
 </head>
 <body>
   <main>
-    <header>
-      <span class="eyebrow">Habit Loop</span>
-      <h1>Privacy Policy</h1>
-      <p class="meta">Last updated: July 23, 2026</p>
-    </header>
+    <article class="card">
+      <h1>Privacy Policy — Habit Loop</h1>
+      <p class="meta">Last updated: December 9, 2026</p>
 
-    <section>
       <h2>1. Introduction</h2>
-      <p>
-        Habit Loop (“the App”) is a simple offline habit tracker developed by
-        Alan Agassi / Why Me (“we”, “us”, or “the Developer”).
-        This Privacy Policy explains how the App handles information when you
-        use it on Android.
-      </p>
-      <p>
-        Habit Loop is designed to work primarily on your device. We do not
-        operate a Habit Loop user account system, and we do not run a Habit Loop
-        backend that stores your habits in the cloud.
-      </p>
-    </section>
+      <p>Habit Loop (“the App”) is a simple offline habit tracker developed by Alan Agassi / Why Me (“we”, “us”, or “the Developer”). This Privacy Policy explains how the App handles information when you use it on Android or iOS.</p>
+      <p>Habit Loop is designed to work entirely on your device. We do not operate a Habit Loop user account system, and we do not run a Habit Loop backend that stores your habits in the cloud.</p>
 
-    <section>
       <h2>2. Information stored on your device</h2>
-      <p>The App may store the following information <strong>locally on your device</strong>:</p>
+      <p>The App may store the following information <strong>locally on your device only</strong>:</p>
       <ul>
         <li>Display name you enter during onboarding</li>
-        <li>Habits you create (names, schedules, styles, and related settings)</li>
-        <li>Habit completion history and streak-related data</li>
-        <li>App preferences such as theme (light / dark)</li>
+        <li>Habits you create (names, schedules, styles, icons, and related settings)</li>
+        <li>Habit completion history, streaks, and League points / badges</li>
+        <li>App preferences such as theme (system / light / dark), haptics, and sound</li>
+        <li>Reminder schedule, reminder sound level, and whether reminders are enabled</li>
       </ul>
-      <p>
-        This information is saved in encrypted on-device storage. An encryption
-        key is kept in your device’s secure storage (Android Keystore) and is
-        not uploaded to us.
-      </p>
-    </section>
+      <p>This information is saved in <strong>AES-encrypted</strong> on-device storage (Hive). An encryption key is kept in your device’s secure storage (Android Keystore / iOS Keychain) and is not uploaded to us.</p>
 
-    <section>
-      <h2>3. Information we do not collect</h2>
-      <p>We do <strong>not</strong> intentionally collect, receive, or sell:</p>
+      <h2>3. What we do not collect</h2>
+      <p>We do <strong>not</strong> collect, receive, sell, or share:</p>
       <ul>
-        <li>Email addresses, phone numbers, or passwords for Habit Loop accounts</li>
-        <li>Location data</li>
-        <li>Contacts, photos, or microphone/camera data</li>
-        <li>Advertising IDs for ads targeting</li>
-        <li>Analytics profiles of your habit history on our servers</li>
+        <li>Email addresses, phone numbers, or passwords (there are no Habit Loop accounts)</li>
+        <li>Location, contacts, photos, microphone, or camera data</li>
+        <li>Advertising IDs or analytics profiles of your habit history</li>
+        <li>Crash or usage analytics from Habit Loop to our own servers</li>
       </ul>
-      <p>
-        Because habit data stays on your device, uninstalling the App or clearing
-        the App’s data will typically delete that information from the device.
-      </p>
-    </section>
+      <p>There is <strong>no Habit Loop network service</strong>. The App does not require an internet connection to track habits.</p>
 
-    <section>
-      <h2>4. Internet use and third parties</h2>
-      <p>
-        Habit Loop does not require you to create an online account and does not
-        sync your habits to our servers.
-      </p>
-      <p>
-        The App may use the Google Fonts service to load fonts used in the
-        interface. When that happens, your device may contact Google’s servers
-        (for example to download a font file). That request is handled by Google
-        under Google’s own policies. Habit content and your display name are not
-        sent to Google Fonts as part of that process.
-      </p>
-      <p>
-        Google Play may also process standard app distribution, update, and
-        crash/diagnostics information according to Google’s policies when you
-        install or use apps from the Play Store.
-      </p>
-    </section>
+      <h2>4. Fonts, notifications, and sounds</h2>
+      <ul>
+        <li><strong>Fonts:</strong> Interface fonts (for example Manrope) are <strong>bundled with the App</strong>. The App does not download fonts from Google Fonts or other online font services at runtime.</li>
+        <li><strong>Local notifications:</strong> Reminders are scheduled by the operating system on your device. The title, time, and sound stay on the phone. Habit Loop does not send reminder contents to a server. Reminders respect system Do Not Disturb and volume settings.</li>
+        <li><strong>Optional sound effects:</strong> Check-in and celebration sounds play only from files packaged with the App, and only when you leave sounds enabled in Settings.</li>
+      </ul>
+      <p>Google Play or the App Store may still process standard distribution, update, and store diagnostics under their own policies when you install or update apps from those stores.</p>
 
-    <section>
       <h2>5. Children’s privacy</h2>
-      <p>
-        Habit Loop is a general-audience productivity app. We do not knowingly
-        collect personal information from children. Because we do not operate a
-        cloud account for the App, we do not solicit children’s personal data
-        online through Habit Loop.
-      </p>
-    </section>
+      <p>Habit Loop is a general-audience productivity app. We do not knowingly collect personal information from children. Because we do not operate a cloud account for the App, we do not solicit children’s personal data online through Habit Loop.</p>
 
-    <section>
       <h2>6. Data security</h2>
-      <p>
-        Local habit and account preference data is encrypted on the device.
-        No method of electronic storage is completely secure, so we cannot
-        guarantee absolute security of on-device data (for example if the device
-        itself is compromised).
-      </p>
-    </section>
+      <p>Local habit and preference data is AES-encrypted on the device, with the key in platform secure storage. No method of electronic storage is completely secure, so we cannot guarantee absolute security of on-device data (for example if the device itself is compromised).</p>
 
-    <section>
-      <h2>7. Your choices</h2>
+      <h2>7. Backups</h2>
+      <p>Backups. You can export your habits to a file and share it wherever you choose, for example your own cloud storage or email. The app does not upload or store that file. If you set a passphrase, the file is encrypted on your device, and it cannot be recovered if you forget the passphrase. Importing a backup replaces the data currently in the app.</p>
+
+      <h2>8. How to delete your data</h2>
+      <p>You can remove Habit Loop data in any of these ways:</p>
       <ul>
-        <li>You can edit or delete habits inside the App.</li>
-        <li>You can clear App data in Android settings, which removes locally stored Habit Loop data.</li>
-        <li>You can uninstall the App at any time.</li>
+        <li>Delete individual habits inside the App</li>
+        <li>Use <strong>Settings → Reset all data</strong> (requires typing a confirmation word)</li>
+        <li>Clear the App’s storage in system Settings</li>
+        <li>Uninstall the App</li>
       </ul>
-    </section>
+      <p>Because data is only on the device, these actions remove it from that device. We do not hold a cloud copy to delete.</p>
 
-    <section>
-      <h2>8. Changes to this policy</h2>
-      <p>
-        We may update this Privacy Policy from time to time. The “Last updated”
-        date at the top will change when we do. Continued use of the App after
-        an update means you accept the revised policy.
-      </p>
-    </section>
+      <h2>9. Changes to this policy</h2>
+      <p>We may update this Privacy Policy from time to time. The “Last updated” date at the top will change when we do. Continued use of the App after an update means you accept the revised policy.</p>
 
-    <section>
-      <h2>9. Contact</h2>
-      <p>
-        If you have questions about this Privacy Policy or Habit Loop, contact:
-      </p>
-      <p>
-        <strong>Developer:</strong> Alan Agassi / Why Me<br />
-        <strong>App:</strong> Habit Loop<br />
-        <strong>Package:</strong> com.why_me.habit_loop<br />
-        <strong>Email:</strong>
-        <a href="mailto:alanantonyagassi@gmail.com">alanantonyagassi@gmail.com</a>
-      </p>
-    </section>
+      <h2>10. Contact</h2>
+      <ul>
+        <li><strong>Developer:</strong> Alan Agassi / Why Me</li>
+        <li><strong>App:</strong> Habit Loop</li>
+        <li><strong>Package:</strong> com.why_me_i_see.habit_loop</li>
+        <li><strong>Email:</strong> <a href="mailto:alanantonyagassi@gmail.com">alanantonyagassi@gmail.com</a></li>
+      </ul>
 
-    <footer>
-      © 2026 Habit Loop · Why Me
-    </footer>
+      <footer>© 2026 Habit Loop · Why Me</footer>
+    </article>
   </main>
 </body>
 </html>
